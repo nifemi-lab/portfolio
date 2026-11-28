@@ -64,8 +64,7 @@
           <p class="card-tag">${style.category}</p>
           <h3 class="card-name">${style.name}</h3>
           <p class="card-price">${priceLabel(style.price)}</p>
-          <a class="btn btn-line card-btn" target="_blank" rel="noopener"
-             href="${waLink(`Hello ${SITE.name}, I'd like to book the ${style.name} (${style.category}). Event date: ___`)}">
+          <a class="btn btn-line card-btn" href="order.html?style=${encodeURIComponent(style.id)}">
             Book This Style
           </a>
         </div>`;

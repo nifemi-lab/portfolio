@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Order — SirKays Bespoke Native Wear · Lagos</title>
+  <meta name="description" content="Place a bespoke order with SirKays — choose your style and fit, and send your order straight to our WhatsApp." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b0b0c'/%3E%3Cpath d='M32 12 44 32 32 52 20 32Z' fill='none' stroke='%23c9a24b' stroke-width='2'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="index.html">SirKays<span class="wordmark-dot">·</span><span class="wordmark-city">Lagos</span></a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html#styles">Styles</a>
+        <a href="index.html#craft">The Craft</a>
+        <a href="index.html#process">How It Works</a>
+        <a href="order.html" aria-current="page">Order</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-gold btn-sm header-cta" data-wa-generic href="#">Book on WhatsApp</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section order-section" aria-labelledby="order-title">
+      <div class="container order-wrap">
+        <p class="eyebrow">Place an order</p>
+        <h1 class="order-title" id="order-title">Order your piece.</h1>
+        <p class="order-sub">Choose a silhouette and tell us about the fit. Sending the form opens WhatsApp with your order written out — we'll confirm details and price there.</p>
+
+        <form class="order-form" id="order-form">
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">Full name <span class="req" aria-hidden="true">*</span></label>
+              <input id="name" name="name" type="text" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="phone">WhatsApp number <span class="req" aria-hidden="true">*</span></label>
+              <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="0803 000 0000" required />
+            </div>
+            <div class="field">
+              <label for="style">Style <span class="req" aria-hidden="true">*</span></label>
+              <select id="style" name="style" required>
+                <option value="" selected disabled>Select a style</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="event-date">Event date <span class="req" aria-hidden="true">*</span></label>
+              <input id="event-date" name="eventDate" type="date" required />
+            </div>
+          </div>
+
+          <fieldset class="fit-group">
+            <legend>Fit</legend>
+            <div class="radio-row">
+              <label class="radio-option">
+                <input type="radio" name="fit" value="shop" checked />
+                <span><strong>Measure me at the shop</strong><small>Come in before sewing</small></span>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="fit" value="measurements" />
+                <span><strong>I have my measurements</strong><small>Enter them below, in cm</small></span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="measurements" id="measurements" hidden>
+            <div class="form-grid">
+              <div class="field">
+                <label for="chest">Chest</label>
+                <input id="chest" name="chest" type="text" inputmode="decimal" placeholder="e.g. 104" />
+              </div>
+              <div class="field">
+                <label for="waist">Waist</label>
+                <input id="waist" name="waist" type="text" inputmode="decimal" placeholder="e.g. 92" />
+              </div>
+              <div class="field">
+                <label for="shoulder">Shoulder</label>
+                <input id="shoulder" name="shoulder" type="text" inputmode="decimal" placeholder="e.g. 46" />
+              </div>
+              <div class="field">
+                <label for="length">Top length</label>
+                <input id="length" name="length" type="text" inputmode="decimal" placeholder="e.g. 150" />
+              </div>
+              <div class="field">
+                <label for="sleeve">Sleeve</label>
+                <input id="sleeve" name="sleeve" type="text" inputmode="decimal" placeholder="e.g. 62" />
+              </div>
+              <div class="field">
+                <label for="trouser">Trouser length</label>
+                <input id="trouser" name="trouser" type="text" inputmode="decimal" placeholder="e.g. 102" />
+              </div>
+            </div>
+          </div>
+
+          <div class="form-grid form-grid-lower">
+            <div class="field">
+              <label for="fabric">Fabric</label>
+              <select id="fabric" name="fabric">
+                <option>Choose fabric in shop</option>
+                <option>I'll bring my own fabric</option>
+                <option>Not sure — please advise</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="budget">Budget (optional)</label>
+              <input id="budget" name="budget" type="text" placeholder="e.g. ₦80,000" />
+            </div>
+            <div class="field field-full">
+              <label for="notes">Notes (optional)</label>
+              <textarea id="notes" name="notes" rows="4" placeholder="Colour, embroidery, occasion, anything else…"></textarea>
+            </div>
+          </div>
+
+          <p class="form-note"><span class="req" aria-hidden="true">*</span> Required. Your details go straight to SirKays on WhatsApp — nothing is stored on this site.</p>
+
+          <div class="form-actions">
+            <button class="btn btn-gold" type="submit">Send Order on WhatsApp</button>
+          </div>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-mark">SirKays · Lagos</span>
+      <span>© <span id="year">2026</span> SirKays. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/order.js"></script>
+</body>
+</html>
