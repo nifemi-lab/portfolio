@@ -1,8 +1,7 @@
 const SITE = {
   name: "SirKays",
   city: "Lagos",
-  // Placeholder number for the preview — replace with the boss's real WhatsApp number.
-  whatsappNumber: "2348012345678",
+  whatsappNumber: "2348023933235",
 };
 
 const CATEGORIES = ["All", "Agbada", "Kaftan", "Senators", "Shirts"];
